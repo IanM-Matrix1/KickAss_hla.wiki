@@ -1,5 +1,7 @@
 Purpose: To provide a higher-level access to the keyboard and both joystick ports.
 
+Note that if you #import this file, it will automatically #import the hla.inc file too.
+
 __TOC__
 
 = Statements provided by this library =
