@@ -1,0 +1,123 @@
+__TOC__
+
+= Standard keyName values =
+
+{| class="wikitable"
+! |
+! colspan="8"| Column
+|-
+! scope="col"| 
+! scope="col"| 7
+! scope="col"| 6
+! scope="col"| 5
+! scope="col"| 4
+! scope="col"| 3
+! scope="col"| 2
+! scope="col"| 1
+! scope="col"| 0
+|-
+| Row 0
+| DEL
+| RETURN
+| LEFT
+| F7
+| F1
+| F3
+| F5
+| UP
+|-
+| Row 1
+| LEFT SHIFT
+| E
+| S
+| Z
+| 4
+| A
+| W
+| 3
+|-
+| Row 2
+| X
+| T
+| F
+| C
+| 6
+| D
+| R
+| 5
+|-
+| Row 3
+| V
+| U
+| H
+| B
+| 8
+| G
+| Y
+| 7
+|-
+| Row 4
+| N
+| O
+| K
+| M
+| 0
+| J
+| I
+| 9
+|-
+| Row 5
+| ,
+| @
+| &#58;
+| .
+| -
+| L
+| P
+| +
+|-
+| Row 6
+| /
+| ^ (&#8593;)
+| =
+| RIGHT SHIFT
+| HOME
+| &#59;
+| &#42;
+| £
+|-
+| Row 7
+| RUNSTOP
+| Q
+| CBM
+| SPACE
+| 2
+| CTRL
+| ARROW (&#8592;)
+| 1
+|}
+
+= Additional aliases for keyNames =
+
+{| class="wikitable"
+! scope="col"| Alias
+! scope="col"| Equivalent to
+|-
+| ESCAPE
+| RUNSTOP
+|-
+| LSHIFT
+| LEFT SHIFT
+|-
+| RSHIFT
+| RIGHT SHIFT
+|-
+| UP ARROW
+| ^
+|-
+| LEFT ARROW
+| ARROW
+|-
+|}
+
+In addition, the keyName of " " has been mapped to SPACE.
