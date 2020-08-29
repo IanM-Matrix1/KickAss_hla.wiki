@@ -106,6 +106,9 @@ __TOC__
 | ESCAPE
 | RUNSTOP
 |-
+| ENTER
+| RETURN
+|-
 | LSHIFT
 | LEFT SHIFT
 |-
