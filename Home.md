@@ -8,7 +8,7 @@ Details of how to configure KickAss to use the HLA files can be found on the [[K
 
 You can find details of what is provided and some implementation details in the following links:
 
-- [[HLA main include file|hla.inc]]
+- [[hla.inc|hla.inc]] - the main HLA file.
 
 ## Implementation notes
 
