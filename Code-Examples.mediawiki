@@ -1,0 +1,29 @@
+__TOC__
+
+= simple_loops =
+
+== print_string_v1.asm ==
+
+Very simple example of a loop contrasting a loop written in standard assembly format, and the same loop written using the structured commands.
+
+== print_string_v2.asm ==
+
+Another example, using the structured loop commands, but also advancing the idea of making assembly a little higher level than standard assembly.
+
+== print_string_v3.asm ==
+
+The previous examples used zero-terminated strings, while this example uses a size-prefixed string to carry out the same task and demonstrates a structured loop embedded within a structured if.
+
+== print_string_v4.asm ==
+
+Just to fill out the set, printing strings properly. Doesn't actually demonstrate any loops.
+
+= joystick =
+
+== simple_fire_down.asm ==
+
+Demonstrates a simple check of the fire button on joystick port 2 using the if_key_down statement - holding the button will cycle the screen colour from white, through the greys and into black, then in reverse back to white again.
+
+== simple_fire_pressed.asm ==
+
+This is pretty much the same code as simple_fire_down.asm, except it uses the if_key_pressed statement to demonstrate the one-shot behaviour of 'pressed' vs 'down'.
