@@ -8,9 +8,9 @@ Details of how to configure KickAss to use the HLA files can be found on the [[K
 
 You can find details of what is provided and some implementation details in the following links:
 
-- [[hla.inc|hla.inc]] - the main HLA file.
+* [[hla.inc|hla.inc]] - the main HLA file.
 
-## Implementation notes
+= Implementation notes =
 
 KickAss has a built-in phobia against overwriting memory locations it has already assembled bytes to. Even if you set the options for KickAss to allow overwriting, it will issue warnings.
 
@@ -22,6 +22,6 @@ For example, if an 'else' is encountered after an 'if', it is the responsibility
 
 One thing that I tried to do is to include an actual label in each of the routines anyway as a debugging aid. KickAss very kindly makes each of these labels unique by appending a numeric value and will provide these to the VICE monitor if you set KickASS options appropriately. The labels are visible in the ByteDump.txt if you also have this enabled.
 
-## Credits
+= Credits =
 
 Inspired by Garth Wilson - http://wilsonminesco.com
