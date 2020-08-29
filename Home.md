@@ -4,6 +4,8 @@ I prefer some structure in my code.
 
 KickAssembler doesn't seem to have anything that will provide that structure for assembly code, so I have added the infrastructure to support this, and to allow for future expansion.
 
+Details of how to configure KickAss to use the HLA files can be found on the [[KickAss Configuration|KickAss Configuration]] page.
+
 You can find details of what is provided and some implementation details in the following links:
 
 - [[HLA main include file|hla.inc]]
