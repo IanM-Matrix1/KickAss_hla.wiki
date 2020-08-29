@@ -1,5 +1,3 @@
-# hla.inc
-
 The code in this file both provides the simple conditional if...else...endif and a flexible for of looping bases upon the processor flags.
 
 ## Structures current available
